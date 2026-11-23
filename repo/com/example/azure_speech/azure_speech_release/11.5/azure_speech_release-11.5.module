@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.example.azure_speech",
+    "module": "azure_speech_release",
+    "version": "11.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-83675ed27633283e7fc296c8bca22e841224c096"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "azure_speech_release-11.5.aar",
+          "url": "azure_speech_release-11.5.aar",
+          "size": 12746,
+          "sha512": "68e3f5975d6cf062574ea7c34d7d45e68853a1da7eba8d8ab9a3c593f0a59896ce8503a3aaed6db09d4afe2057436ab5e492b9b68e2f9adb481d15b4dcfacc8e",
+          "sha256": "b188c659a600d7db727fa047cc4278f429aac9d00e87e4952e4e89344f0f993e",
+          "sha1": "687474c8975f7ed80fb7b5934a608a592020caf6",
+          "md5": "64d2b139a306387ad29cca6e70e67821"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-83675ed27633283e7fc296c8bca22e841224c096"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk7",
+          "version": {
+            "requires": "1.7.10"
+          }
+        },
+        {
+          "group": "com.microsoft.cognitiveservices.speech",
+          "module": "client-sdk",
+          "version": {
+            "requires": "1.48.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "azure_speech_release-11.5.aar",
+          "url": "azure_speech_release-11.5.aar",
+          "size": 12746,
+          "sha512": "68e3f5975d6cf062574ea7c34d7d45e68853a1da7eba8d8ab9a3c593f0a59896ce8503a3aaed6db09d4afe2057436ab5e492b9b68e2f9adb481d15b4dcfacc8e",
+          "sha256": "b188c659a600d7db727fa047cc4278f429aac9d00e87e4952e4e89344f0f993e",
+          "sha1": "687474c8975f7ed80fb7b5934a608a592020caf6",
+          "md5": "64d2b139a306387ad29cca6e70e67821"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "azure_speech_release-11.5-sources.jar",
+          "url": "azure_speech_release-11.5-sources.jar",
+          "size": 4714,
+          "sha512": "aa10bfb78971a41d85c4b61596acfa607c4e5bda8fa0f15395d79d139a531bfe6e9f5c11f4e406895329f2ab3df4e2f300d15573260a4095e5c0b76b08c739f9",
+          "sha256": "0ea5ec13a36a36a59f15ec72d4c38bea08ea13d9189c3fb1e487645fbc0694bf",
+          "sha1": "a42d3835a64ee226993d175b93ca53f44cc9198b",
+          "md5": "208cc35d60581b1ceddc86b499dd375c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "azure_speech_release-11.5-javadoc.jar",
+          "url": "azure_speech_release-11.5-javadoc.jar",
+          "size": 262203,
+          "sha512": "9a9f3f1cab22d201b9c2958bb75f22d979e4ab9069da2849062de4467d7145fd7a88ff0faccde83e1f6061cafeac36063682e65ae2f111778d8a1e22d6f07c87",
+          "sha256": "61a35c8df7538a5c8c0819e5f93a659e2338d35bd7d0efa97e2c5ce66e1b9d04",
+          "sha1": "2b75f3b39dc2c3c9b29c4241953fa49e9882ee82",
+          "md5": "513cd93df04b0658e9fe129f02a0575c"
+        }
+      ]
+    }
+  ]
+}
