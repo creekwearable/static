@@ -3,11 +3,11 @@
   <groupId>creek_aar</groupId>
   <artifactId>creek_aar_release</artifactId>
   <versioning>
-    <latest>11.6</latest>
-    <release>11.6</release>
+    <latest>11.7</latest>
+    <release>11.7</release>
     <versions>
-      <version>11.6</version>
+      <version>11.7</version>
     </versions>
-    <lastUpdated>20261123185848</lastUpdated>
+    <lastUpdated>20261127141413</lastUpdated>
   </versioning>
 </metadata>
