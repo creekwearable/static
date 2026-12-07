@@ -1,0 +1,90 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.boskokg.flutter_creek_blue_plus",
+    "module": "flutter_creek_blue_plus_release",
+    "version": "0.0.26",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-235db911ba279722f5e685f38b0ed30fa7e8570a"
+          }
+        },
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-javalite",
+          "version": {
+            "requires": "4.0.0-rc-2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_creek_blue_plus_release-0.0.26.aar",
+          "url": "flutter_creek_blue_plus_release-0.0.26.aar",
+          "size": 220471,
+          "sha512": "e768c8adb40fe582b991920070566bee8bbfd3d45674e4420212ab7f0a79b5ed7b4de904cecc26a07e63ea2a5d843c31e163b9ac02994d0e1403daaf766bf1dc",
+          "sha256": "620fb530c2df50046402379ca303a4a723e6ab60d5474aa64438694c836f0ae7",
+          "sha1": "217051ae6f54a7d8c7e817d285f59d75b892ac8d",
+          "md5": "e88db03ad88bf2a24057349c941e9cfc"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-235db911ba279722f5e685f38b0ed30fa7e8570a"
+          }
+        },
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-javalite",
+          "version": {
+            "requires": "4.0.0-rc-2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_creek_blue_plus_release-0.0.26.aar",
+          "url": "flutter_creek_blue_plus_release-0.0.26.aar",
+          "size": 220471,
+          "sha512": "e768c8adb40fe582b991920070566bee8bbfd3d45674e4420212ab7f0a79b5ed7b4de904cecc26a07e63ea2a5d843c31e163b9ac02994d0e1403daaf766bf1dc",
+          "sha256": "620fb530c2df50046402379ca303a4a723e6ab60d5474aa64438694c836f0ae7",
+          "sha1": "217051ae6f54a7d8c7e817d285f59d75b892ac8d",
+          "md5": "e88db03ad88bf2a24057349c941e9cfc"
+        }
+      ]
+    }
+  ]
+}
