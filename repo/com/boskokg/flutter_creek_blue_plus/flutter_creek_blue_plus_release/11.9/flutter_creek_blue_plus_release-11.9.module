@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.boskokg.flutter_creek_blue_plus",
+    "module": "flutter_creek_blue_plus_release",
+    "version": "11.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.1.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-83675ed27633283e7fc296c8bca22e841224c096"
+          }
+        },
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-javalite",
+          "version": {
+            "requires": "4.0.0-rc-2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_creek_blue_plus_release-11.9.aar",
+          "url": "flutter_creek_blue_plus_release-11.9.aar",
+          "size": 218778,
+          "sha512": "6908f35bbe0f593d2b4137635554966e0b80aba655303cf15a4533545d5675197be47f7020bcb1ba7212ba30342545ec80e1134d9b2cf6ed2dfdf4e1d3f04245",
+          "sha256": "29deefabd0465dca19ef0dc5878c5e7beb7f8d5eac218a2205b2251ac9f49a24",
+          "sha1": "024bf7af4fe6503e40b9cf6631335dfe5495fe24",
+          "md5": "f9c487127e647b30982083e1d1b15865"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-83675ed27633283e7fc296c8bca22e841224c096"
+          }
+        },
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-javalite",
+          "version": {
+            "requires": "4.0.0-rc-2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_creek_blue_plus_release-11.9.aar",
+          "url": "flutter_creek_blue_plus_release-11.9.aar",
+          "size": 218778,
+          "sha512": "6908f35bbe0f593d2b4137635554966e0b80aba655303cf15a4533545d5675197be47f7020bcb1ba7212ba30342545ec80e1134d9b2cf6ed2dfdf4e1d3f04245",
+          "sha256": "29deefabd0465dca19ef0dc5878c5e7beb7f8d5eac218a2205b2251ac9f49a24",
+          "sha1": "024bf7af4fe6503e40b9cf6631335dfe5495fe24",
+          "md5": "f9c487127e647b30982083e1d1b15865"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_creek_blue_plus_release-11.9-sources.jar",
+          "url": "flutter_creek_blue_plus_release-11.9-sources.jar",
+          "size": 55681,
+          "sha512": "944b10e1ebcbb8e0879ac8d31e0086ca7762f51d0251f25567ac4f348fb1eb9c28a53172691100bd8cbeeaf8b5de9dff81e29178ade8f6a57554e2c92f6c7425",
+          "sha256": "5e695ca9340cf22d275a53cedc93d448a71652caf5497d86395f67b5765a51e5",
+          "sha1": "2437f0895e5272fda762a0294bc6c8668bf11a68",
+          "md5": "71dcde98b8b62c94b6e76a494d139457"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "flutter_creek_blue_plus_release-11.9-javadoc.jar",
+          "url": "flutter_creek_blue_plus_release-11.9-javadoc.jar",
+          "size": 730496,
+          "sha512": "8aa8cb70b212c26c49a6eaa1893e3248ee479198e372dcb7c625b255f8acf0711f2e28111b6c649603d867984feddca810e1a0e3755609bde20acedc2f946ebb",
+          "sha256": "288773d14c56e26c748e9b744481f1538e0c7784c6afa395bb6b4d6d90dee10a",
+          "sha1": "6795dbe541aa3ac99a8491dfe1ff11fbbe9120b6",
+          "md5": "3a520eb6d85f6c30a978dee27bca92da"
+        }
+      ]
+    }
+  ]
+}
